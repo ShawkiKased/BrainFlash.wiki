@@ -9,3 +9,12 @@
 |session_token|string|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+**DECKS**
+|column name|datatype|details|
+|-----------|--------|-------|
+|id|integer|not null, primary key|
+|title|string|not null|
+|author_id|string|not null, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
