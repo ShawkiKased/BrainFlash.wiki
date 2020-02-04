@@ -11,6 +11,7 @@
 |updated_at|datetime|not null|
 
 **DECKS**
+
 |column name|datatype|details|
 |-----------|--------|-------|
 |id|integer|not null, primary key|
