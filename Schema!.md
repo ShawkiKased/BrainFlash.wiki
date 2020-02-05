@@ -19,3 +19,13 @@
 |author_id|string|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+**CARDS**
+
+|column name|datatype|details|
+|-----------|--------|-------|
+|id|integer|not null, primary key|
+|title|string|not null|
+|deck_id|string|not null, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
