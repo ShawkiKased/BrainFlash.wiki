@@ -1,6 +1,6 @@
 Here are the list of the MVP list!
 
-**1. NEW ACCOUNT CREATION, LOGIN, AND GUEST DEMO/LOGIN **
+**1. NEW ACCOUNT CREATION, LOGIN, AND GUEST DEMO/LOGIN**
 -People will be able to make a brand new account as well as login. People who aren't will be directed to a guest/demo page.
 
 **2. A PRODUCTION README**
