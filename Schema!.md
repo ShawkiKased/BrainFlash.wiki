@@ -16,7 +16,7 @@
 |-----------|--------|-------|
 |id|integer|not null, primary key|
 |title|string|not null|
-|author_id|string|not null, unique|
+|author_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -26,6 +26,26 @@
 |-----------|--------|-------|
 |id|integer|not null, primary key|
 |title|string|not null|
-|deck_id|string|not null, unique|
+|deck_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+**CATEGORIES**
+
+|column name|datatype|details|
+|-----------|--------|-------|
+|id|integer|not null, primary key|
+|title|string|not null,unique|
+|author_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+**TAGS**
+
+|column name|datatype|details|
+|-----------|--------|-------|
+|id|integer|not null, primary key|
+|category_id|integer|not null|
+|author_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
