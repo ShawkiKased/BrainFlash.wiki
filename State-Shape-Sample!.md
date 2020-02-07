@@ -5,12 +5,12 @@
             1: {
               id: 1,
               username: "SmartGuy360",
-              decks: ______
+              deck_ids: ______
             },
             2: {
               id: 2,
               username: "LearningDude01",
-              decks: _______
+              deck_ids: _______
             }
           },
         {
@@ -18,10 +18,13 @@
             1: {
               id: 1,
               cards: _____
+              category_id:____
+
             },
             2: {
               id: 2,
               cards: _____
+              category_id:_____
             }
           },
         {
@@ -36,6 +39,11 @@
             }
            }
           },
+            categories: {
+              id: 1,
+              deck_ids:_____
+             }
+            },
 
         errors: {
           login: ["Incorrect username/password"],
@@ -44,8 +52,6 @@
         },
       
         session: {
-          id: 1,
-          username: "SmartGuy360",
-          img_url: ___
+          current_user_id: __
         }
     }
