@@ -37,10 +37,6 @@
            }
           },
 
-        ui: {
-          loading: true/false
-        },
-
         errors: {
           login: ["Incorrect username/password"],
           decks: ["Deck needs a name"],
