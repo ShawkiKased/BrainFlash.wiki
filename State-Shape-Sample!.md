@@ -5,12 +5,12 @@
             1: {
               id: 1,
               username: "SmartGuy360",
-              deck_ids: ______
+              deckIds: ______
             },
             2: {
               id: 2,
               username: "LearningDude01",
-              deck_ids: _______
+              deckIds: _______
             }
           },
         {
@@ -18,30 +18,30 @@
             1: {
               id: 1,
               cards: _____
-              category_id:____
+              categoryId:____
 
             },
             2: {
               id: 2,
               cards: _____
-              category_id:_____
+              categoryId:_____
             }
           },
         {
           cards: {
             1: {
               id: 1,
-              deck_id:___
+              deckId:___
             },
             2: {
               id: 2,
-              deck_id:___
+              deckId:___
             }
            }
           },
             categories: {
               id: 1,
-              deck_ids:_____
+              deckIds:_____
              }
             },
 
@@ -52,6 +52,6 @@
         },
       
         session: {
-          current_user_id: __
+          currentUserIid: __
         }
     }
