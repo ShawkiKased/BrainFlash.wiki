@@ -11,10 +11,12 @@ Routes below will be used to render components between` NavBar` and `Footer`
 
 * `/`
     * `Splash`
-* `/login`
-    * `SessionForm`
-* `/signup`
-    * `SessionForm`
+    * `/login`(via models)
+        * `SessionForm`
+    * `/signup`(via models)
+        * `SessionForm`
+
+------To be edited later-----------
 * `/studyhall`
     * `DeckIndex`
         * `Cards`
